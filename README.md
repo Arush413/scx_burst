@@ -122,9 +122,9 @@ Note: the `hog_jain` column in `main.csv` was computed with a parsing bug that c
 line as an extra thread with zero work. The correct value is `hog_jain * (n+1)/n` (n = 8 hogs in
 the `hogs` scenario, 4 in `noisy`), which is about 1.0 for every run.
 
-## Video demo
+## Demo script
 
-`sudo ./demo.sh` runs the live demo shown in the video (Linux default vs scx_burst, then noisy neighbours).
+`sudo ./demo.sh` runs a short live demo: Linux default vs scx_burst on the same workload, then noisy neighbours.
 
 ## Sources
 
